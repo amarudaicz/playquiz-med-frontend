@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #a9d6e5;
+  --color-brand-100: #89c2d9;
+  --color-brand-200: #89c2d9;
+  --color-brand-300: #468faf;
+  --color-brand-400: #2c7da0;
+  --color-brand-500: #2a6f97;
+  --color-brand-600: #014f86;
+  --color-brand-700: #01497c;
+  --color-brand-800: #013a63;
+  --color-brand-900: #012a4a;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
