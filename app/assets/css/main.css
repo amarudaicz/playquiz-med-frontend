@@ -1,18 +1,30 @@
 @import "tailwindcss";
 
+/* 
 @theme {
-  --color-brand-50: #a9d6e5;
-  --color-brand-100: #89c2d9;
-  --color-brand-200: #89c2d9;
-  --color-brand-300: #468faf;
-  --color-brand-400: #2c7da0;
-  --color-brand-500: #2a6f97;
-  --color-brand-600: #014f86;
-  --color-brand-700: #01497c;
-  --color-brand-800: #013a63;
-  --color-brand-900: #012a4a;
+  --color-brand-50: #ECFDF5;
+  --color-brand-100: #D1FAE5;
+  --color-brand-200: #A7F3D0;
+  --color-brand-300: #6EE7B7;
+  --color-brand-400: #34D399;
+  --color-brand-500: #10B981;
+  --color-brand-600: #059669;
+  --color-brand-700: #047857;
+  --color-brand-800: #065F46;
+  --color-brand-900: #064E3B;
+}  */
+@theme {
+  --color-brand-50: #FFF7F2;
+  --color-brand-100: #FCE1D5;
+  --color-brand-200: #F8C5B4;
+  --color-brand-300: #F4A896;
+  --color-brand-400: #EB9077;
+  --color-brand-500: #E07A5F; 
+  --color-brand-600: #CC684F;
+  --color-brand-700: #B85C45;
+  --color-brand-800: #914936;
+  --color-brand-900: #713A2D;
 }
-
 @layer base {
   body {
     @apply bg-slate-50 text-slate-900 antialiased;
