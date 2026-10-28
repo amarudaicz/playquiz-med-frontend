@@ -17,7 +17,7 @@ const linkClass = 'rounded-md px-3 py-1.5 font-medium text-slate-600 hover:bg-sl
 
 <template>
   <header class="border-b border-slate-200 bg-white">
-    <div class="mx-auto flex w-full max-w-2xl items-center justify-between gap-3 px-4 py-3">
+    <div class="mx-auto flex w-full flex-col md:flex-row max-w-2xl items-center justify-between gap-3 px-4 py-3">
       <NuxtLink to="/" class="font-bold text-brand-700 flex items-center gap-2">
         <img src="/logo.png" alt="Logo" class="h-5 w-auto"> PlayQuiz Med
       </NuxtLink>
