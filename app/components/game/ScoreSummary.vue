@@ -2,14 +2,10 @@
 const props = defineProps<{ score: number, correct: number, total: number }>()
 
 const pct = computed(() => (props.total > 0 ? props.correct / props.total : 0))
-const emoji = computed(() => (pct.value >= 0.8 ? '🏆' : pct.value >= 0.5 ? '👏' : '📚'))
 </script>
 
 <template>
   <Card class="text-center">
-    <p class="text-5xl" aria-hidden="true">
-      {{ emoji }}
-    </p>
     <h1 class="mt-3 text-xl font-bold">
       ¡Partida completada!
     </h1>
