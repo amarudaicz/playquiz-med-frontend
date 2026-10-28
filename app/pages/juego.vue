@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { Game, NotStarted } from '~/types/api'
 
-definePageMeta({ middleware: 'auth' })
+definePageMeta({ middleware: 'auth', layout: 'default' })
 useHead({ title: 'Jugar · PlayQuiz Med' })
 
 const quiz = useQuizApi()
