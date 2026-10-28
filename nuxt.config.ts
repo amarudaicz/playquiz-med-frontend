@@ -2,6 +2,7 @@ import tailwindcss from "@tailwindcss/vite";
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
+  modules: ["@vite-pwa/nuxt"],
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
   vite: {
@@ -29,4 +30,39 @@ export default defineNuxtConfig({
       ],
     },
   },
+
+  pwa:{
+    registerType: 'autoUpdate',
+    manifest: {
+      name: 'PlayQuiz Med',
+      short_name: 'PlayQuiz Med',
+      theme_color: '#ffffff',
+      icons: [
+        {
+          src: '/icon.png',
+          sizes: '512x512',
+          type: 'image/png',
+        },
+      ],
+    },
+    workbox: {
+      globPatterns: ['**/*.{js,css,html,ico,png,svg,webp}'],
+      // runtimeCaching: [
+      //   {
+      //     urlPattern: /^https?:\/\/api\.example\.com\/.*/,
+      //     handler: 'StaleWhileRevalidate',
+      //     options: {
+      //       cacheName: 'api-cache',
+      //       expiration: {
+      //         maxEntries: 500,
+      //         maxAgeSeconds: 60 * 60 * 24 * 30, // 30 días
+      //       },
+      //     },
+      //   },
+      // ],
+    },
+    devOptions: {
+      enabled: true,
+    }
+  }
 });

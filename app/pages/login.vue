@@ -3,7 +3,7 @@ import { useAuth } from '~/composables/useAuth'
 import { parseApiError } from '~/utils/api-error'
 
 definePageMeta({ layout: 'auth', middleware: 'guest' })
-useHead({ title: 'Ingresar · PlayQuiz Med' })
+useHead({ title: 'Practica tus conocimientos sobre medicina - Ingresar' })
 
 const { login } = useAuth()
 
