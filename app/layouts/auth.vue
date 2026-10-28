@@ -1,5 +1,5 @@
 <template>
-  <div class="flex items-center flex-col min-h-dvh justify-center px-4 py-10">
+  <div class="grid min-h-dvh place-items-center px-4 py-10">
     <div class="w-full max-w-sm">
       <div class="mb-6 text-center">
         <NuxtLink to="/" class="text-2xl font-bold text-brand-700">
